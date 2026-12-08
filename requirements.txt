@@ -1,0 +1,7 @@
+# Local demo (Streamlit). Versions match the Colab run recorded in summary.json.
+# If pip cannot find tensorflow==2.21.0 for your Python version, install the closest
+# available 2.x version and re-save the model in Colab with that same version.
+tensorflow==2.21.0
+streamlit>=1.35
+pillow
+numpy
